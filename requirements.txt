@@ -1,0 +1,12 @@
+# Apple Silicon (Mac M2 Air / arm64) compatible dependencies
+# Pure-Python or prebuilt macosx_arm64 wheels — no C++ compiler required.
+langgraph>=1.0.0
+langchain-core>=0.3.0
+streamlit>=1.40.0
+pypdf>=5.0.0
+reportlab>=4.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+requests>=2.32.0

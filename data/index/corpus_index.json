@@ -1,0 +1,266 @@
+[
+  {
+    "chunk_id": "Module 3.pdf::p1::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 1,
+    "section": "General Overview",
+    "text": "Module-3 Varun Khare M.Sc. Statistics, M.Tech. CSE (NIT Jaipur) Asst. Professor, AI&DS Dept, CMRIT"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p2::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 2,
+    "section": "General Overview",
+    "text": "From LLMs to AI Agents \u2022 LLMs generate responses but have limited access to external or private information. \u2022 Tools allow LLMs to interact with files, databases, APIs and applications. \u2022 Modern AI systems combine LLMs + Tools + Knowledge + Workflows. \u2022 LLMs \u2192 Understand language, reason over information, and generate responses. \u2022 Tools \u2192 Enable AI to perform actions or interact with external systems such as APIs, databases, and files. \u2022 Knowledge \u2192 Provides domain-specific or up-to-date information through sources such as documents, databases. \u2022 Workflows \u2192 Define the sequence of steps and decisions needed to accomplish a task. Agentic AI Hands-on Session | 1/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p3::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 3,
+    "section": "General Overview",
+    "text": "Intent Detection in Agentic AI \u2022 Intent detection identifies what the user wants to achieve from their query. \u2022 It helps an agent decide the next action or select the appropriate tool. \u2022 In Agentic AI, it can determine whether to answer directly or retrieve external Knowledge from any external source \u2022 Example: \u2022 \u201cWhat is Machine Learning?\u201d \u2192 Answer directly; \u2022 \u201cWhat is our college attendance requirement?\u201d \u2192 Retrieve from Academic Database \u2022 \u201cSummarize the placement information for me.\u201d \u2192 Retrieve the relevant document from placement records and summarize the retrieved information. Agentic AI Hands-on Session | 1/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p4::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 4,
+    "section": "General Overview",
+    "text": "Function Calling, Tools & APIs \u2022 Function calling allows an LLM to decide when a specific tool or function should be invoked. \u2022 A tool is a capability available to the LLM, such as get_weather() or search_documents(). \u2022 An API may work behind a tool to communicate with an external application or service. Agentic AI Hands-on Session | 2/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p5::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 5,
+    "section": "General Overview",
+    "text": "Intent Detection- Identifies what the user is trying to achieve from their query. Converts a natural-language request into a meaningful intent/category. Example: \u201cWhat is the temperature in Agra?\u201d \u2192 WEATHER Routing- Uses the detected intent to decide where the request should be sent. Routes the request to the appropriate tool, API, agent, workflow, or directly to the LLM.- Example: WEATHER \u2192 Weather Tool \u2192 Weather API In short: Intent Detection = What does the user want? Routing = Who/what should handle it?"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p6::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 6,
+    "section": "General Overview",
+    "text": "Intent Detection and Tools Hands-On Usage DEMO Api used : Weather API : https://openweathermap.org/api Google Maps API : https://console.cloud.google.com/apis/credentials Note: Store API keys and other sensitive credentials in a `.env` file to keep them separate from your source code. Add `.env` to your `.gitignore` file to prevent accidentally uploading it to GitHub. Additional security tip: Never hard-code API keys in your Python scripts, and avoid sharing .env files publicly."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p7::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 7,
+    "section": "General Overview",
+    "text": "Why do we need RAG ? \u2022 Imagine asking to ChatGPT or any other LLM, \u201cWhat are upcoming Tech Fests are going in to happen in your College\u201d \u2022 It might give a generic answer, \u201c College Tech Fest conducts Hackathons, Robotic Events, etc.\u201d \u2022 If we can develop a system in which An LLM can have access to our college database and documents, it can refer that and can come up with exact details of tech fest like dates, venue, etc etc."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p8::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 8,
+    "section": "General Overview",
+    "text": "What is RAG??"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p9::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 9,
+    "section": "General Overview",
+    "text": "Why do we need RAG ? \u2022 Gets fresh and accurate information : LLMs only know what they learned during training \u2014 they can\u2019t access new or private data. RAG connects the LLM to external sources (like your documents or databases) so it can answer with the latest facts. \u2022 Improves factual correctness : LLMs sometimes make up wrong answers (\u201challucinations\u201d). RAG reduces this by giving the LLM real facts as extra input before it generates an answer. Uses smart search with vector databases instead of keyword search \u2022 RAG uses semantic search : It finds information that means the same thing as your query, not just matches words."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p9::c2",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 9,
+    "section": "General Overview",
+    "text": "uses semantic search : It finds information that means the same thing as your query, not just matches words. This search is powered by embeddings stored in vector databases like Chroma. \u2022 Ensures relevant and high-quality answers : RAG first retrieves only the most relevant chunks of data, then the LLM writes an answer based on those. This makes responses more accurate, consistent, and easier to verify. \u2022 Works with chatbots and AI agents : RAG lets AI systems use your own or up-to-date data (like PDFs, company docs, or websites). That\u2019s how modern AI assistants give useful, context-aware answers."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p10::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 10,
+    "section": "General Overview",
+    "text": "How AI models understands Natural Languages ???.....Word Embeddings !!! \u2022 Embeddings convert text into numerical vectors representing semantic meaning. \u2022 Semantically similar text generally produces vectors that are closer in vector space. \u2022 Embeddings enable semantic search rather than only exact keyword matching \u2022 A word embedding maps each word to a vector in an n-dimensional space (for example, 300 dimensions). \u2022 Words with similar meanings or usage end up close to each other in this vector space."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p12::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 12,
+    "section": "General Overview",
+    "text": "Contd\u2026"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p13::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 13,
+    "section": "General Overview",
+    "text": "Vector Databases & ChromaDB \u2022 Vector databases store embeddings and perform similarity-based retrieval. \u2022 ChromaDB is an open-source vector database suitable for local RAG applications. Other Popular Vector DBs include Pinecone, FAISS, Qdrant, etc etc \u2022 Pipeline: Documents \u2192 Chunks \u2192 Embeddings \u2192 ChromaDB \u2192 Similarity Search. Agentic AI Hands-on Session | 4/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p14::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 14,
+    "section": "General Overview",
+    "text": "Retrieval-Augmented Generation (RAG) \u2022 RAG retrieves relevant information before asking the LLM to generate an answer. \u2022 RAG enables LLMs to answer questions from private PDFs and organizational documents. Agentic AI Hands-on Session | 5/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p15::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 15,
+    "section": "General Overview",
+    "text": "Chunking Hands-On DEMO"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p16::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 16,
+    "section": "General Overview",
+    "text": "Mean Pooling: The token vectors are averaged dimension-wise to generate a single vector representing the entire chunk (e.g., 384 dimensions). Semantic Representation: The resulting chunk embedding captures useful contextual meaning and can be stored in a vector database for similarity-based retrieval in RAG. How Chunk embeddings are calculated ???"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p17::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 17,
+    "section": "General Overview",
+    "text": "Mean pooling is one of the most widely used techniques for converting token embeddings into a single sentence or chunk embedding, especially in Sentence Transformers. Technique Typical usage Mean Pooling Very common in sentence embeddings and RAG CLS Pooling Common in BERT-based architectures Max Pooling Less common for general-purpose text embeddings Attention Pooling Used in some specialized or learned pooling architectures"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p18::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 18,
+    "section": "General Overview",
+    "text": "LangChain"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p19::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 19,
+    "section": "General Overview",
+    "text": "LangChain & PDF Question Answering \u2022 LangChain provides components for document loading, chunking, embeddings and retrieval. \u2022 PDF documents are split into smaller chunks before creating embeddings. \u2022 Ex : LangChain + ChromaDB + Ollama can create a completely local PDF Q&A system. Agentic AI Hands-on Session | 6/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p20::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 20,
+    "section": "General Overview",
+    "text": "Agentic RAG Agentic AI Hands-on Session | 7/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p21::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 21,
+    "section": "General Overview",
+    "text": "Vector Database Demo"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p22::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 22,
+    "section": "General Overview",
+    "text": "Langchain Demo"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p23::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 23,
+    "section": "General Overview",
+    "text": "RAG DEMO"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p24::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 24,
+    "section": "General Overview",
+    "text": "Model Context Protocol (MCP) Agentic AI Hands-on Session | 8/10 MCP is an open standard, developed by Anthropic that enables AI applications to connect with and use external tools, APIs, data sources, and services through a common protocol."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p26::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 26,
+    "section": "General Overview",
+    "text": "MCP Contd\u2026 \u2022 MCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems. \u2022 Using MCP, AI applications like Claude or ChatGPT can connect to data sources (e.g. local files, databases), tools (e.g. search engines, calculators) and workflows (e.g. specialized prompts)\u2014enabling them to access key information and perform tasks. \u2022 Think of MCP like a USB-C port for AI applications. Just as USB-C provides a standardized way to connect electronic devices, MCP provides a standardized way to connect AI applications to external systems."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p27::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 27,
+    "section": "General Overview",
+    "text": "Contd.. \u2022 MCP uses JSON-RPC 2.0 as its underlying RPC protocol. Client and servers send requests to each other and respond accordingly. Notifications can be used when no response is required. \u2022 The protocol distinguishes between MCP hosts, MCP clients and MCP servers. \u2022 Ex : Request Object : Sent by the client to invoke a remote method"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p28::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 28,
+    "section": "General Overview",
+    "text": "What can MCP enable? \u2022 Agents can access your Google Calendar and Notion, acting as a more personalized AI assistant. \u2022 Claude Code can generate an entire web app using a Figma design. \u2022 Enterprise chatbots can connect to multiple databases across an organization, empowering users to analyze data using chat. \u2022 AI models can create 3D designs on Blender and print them out using a 3D printer."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p29::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 29,
+    "section": "General Overview",
+    "text": "Why does MCP matter? \u2022 Depending on where you sit in the ecosystem, MCP can have a range of benefits. \u2022 Developers: MCP reduces development time and complexity when building, or integrating with, an AI application or agent. \u2022 AI applications or agents: MCP gives them access to an ecosystem of data sources, tools and apps, which enhances their capabilities and improves the end-user experience. \u2022 End-users: MCP results in more capable AI applications or agents that can access user data and take actions on the user\u2019s behalf when necessary."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p30::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 30,
+    "section": "General Overview",
+    "text": "Contd.. \u2022 The key participants in the MCP architecture are: \u2022 MCP Host: The AI application that coordinates and manages one or multiple MCP clients \u2022 MCP Client: A component that maintains a connection to an MCP server and obtains context from an MCP server for the MCP host to use \u2022 MCP Server: A program that provides context to MCP clients"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p31::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 31,
+    "section": "General Overview",
+    "text": "Contd\u2026 \u2022 For example: Visual Studio Code acts as an MCP host. When Visual Studio Code establishes a connection to an MCP server, such as the Sentry MCP server, the Visual Studio Code runtime instantiates an MCP client object that maintains the connection to the Sentry MCP server. When Visual Studio Code subsequently connects to another MCP server, such as the local filesystem server, the Visual Studio Code runtime instantiates an additional MCP client object to maintain this connection."
+  },
+  {
+    "chunk_id": "Module 3.pdf::p32::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 32,
+    "section": "General Overview",
+    "text": "MCP Demo \u2022 Github MCP Server \u2022 https://github.com/mcp/io.github.github/gith ub-mcp-server"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p33::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 33,
+    "section": "General Overview",
+    "text": "Workflow Orchestration \u2022 Workflow orchestration coordinates multiple steps, tools and services in an AI application. \u2022 Example: PDF \u2192 Chunk \u2192 Embed \u2192 Store \u2192 Retrieve \u2192 Generate \u2192 Evaluate. \u2022 Platforms and frameworks such as n8n and LangGraph can orchestrate complex AI workflows. Agentic AI Hands-on Session | 9/10"
+  },
+  {
+    "chunk_id": "Module 3.pdf::p34::c1",
+    "doc_name": "Module 3.pdf",
+    "doc_type": "notes",
+    "page": 34,
+    "section": "General Overview",
+    "text": "Ragas (Retrieval Augmented Generation Assessment) \u2022 Answer Relevance: Does the generated answer address the user\u2019s question? \u2022 Faithfulness: Is the answer supported by the retrieved context? \u2022 Context Relevance: Did the retriever provide useful information for answering the question? Agentic AI Hands-on Session | 10/10"
+  }
+]
